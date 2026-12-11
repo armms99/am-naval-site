@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdelrahman Mamdouh — Naval Architect</title>
+<meta name="description" content="Abdelrahman Mamdouh, naval architect and marine engineer: hull form, structural design (ISO 12215 and class rules), stability, CFD, FEA, 3D modelling and rendering for aluminium, GRP, HDPE and steel vessels.">
+<link rel="canonical" href="https://am-naval.com/">
+<meta name="theme-color" content="#F4F2EE">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://am-naval.com/">
+<meta property="og:title" content="Abdelrahman Mamdouh — Naval Architect">
+<meta property="og:description" content="Hull form, structure, stability, CFD and FEA for yachts, workboats, patrol craft and commercial vessels.">
+<meta property="og:image" content="https://am-naval.com/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Abdelrahman Mamdouh - Naval Architect",
+  "url": "https://am-naval.com/",
+  "logo": "https://am-naval.com/images/icon-512.png",
+  "description": "Naval architecture and marine engineering services.",
+  "areaServed": "Worldwide",
+  "sameAs": [
+    "https://www.linkedin.com/company/abdelrahman-m-naval-architect/",
+    "https://www.facebook.com/AM.Naval.Architect",
+    "https://www.youtube.com/@abdelrahmanmamdouh948"
+  ],
+  "founder": { "@type": "Person", "name": "Abdelrahman Mamdouh", "jobTitle": "Naval Architect & Marine Engineer", "alumniOf": "Alexandria University" }
+}
+</script>
+
+<style>
+:root{
+  --paper:#F4F2EE; --paper-2:#ECE9E3; --white:#FBFAF8;
+  --ink:#16181B; --ink-2:#4E5257; --ink-3:#85888C;
+  --rule:#D8D4CC; --hair:rgba(22,24,27,.12);
+  --night:#141618; --night-2:#1D2023; --night-ink:#E9E6E0; --night-mute:#9A9C9E; --night-rule:rgba(233,230,224,.14);
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --px:clamp(1.25rem,5vw,4.5rem);
+  --py:clamp(4.5rem,9vw,8.5rem);
+  --max:1280px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:1.5px solid var(--ink);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+.label{font-family:var(--mono);font-size:.7rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto;z-index:100;background:rgba(244,242,238,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-bottom-color:var(--rule)}
+.nav{padding:0 var(--px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.05rem 0}
+.brand{display:flex;align-items:center;gap:.9rem}
+.brand img{height:26px;width:auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.2;padding-left:.9rem;border-left:1px solid var(--rule)}
+.brand-name{font-family:var(--serif);font-size:1.05rem;font-weight:500;letter-spacing:.005em}
+.brand-sub{font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3)}
+.nav-links{display:flex;gap:2.1rem;list-style:none}
+.nav-links a{font-size:.86rem;font-weight:400;color:var(--ink-2);position:relative;padding:.2rem 0;transition:color .2s}
+.nav-links a::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav-links a:hover,.nav-links a.active{color:var(--ink)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-cta{font-size:.82rem;font-weight:500;padding:.6rem 1.25rem;border:1px solid var(--ink);transition:background .2s,color .2s;white-space:nowrap}
+.nav-cta:hover{background:var(--ink);color:var(--paper)}
+.menu-btn{display:none;background:none;border:1px solid var(--rule);width:42px;height:38px;cursor:pointer;position:relative}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{position:absolute;left:11px;width:18px;height:1.5px;background:var(--ink);content:'';transition:transform .25s}
+.menu-btn span{top:18px}.menu-btn span::before{left:0;top:-6px}.menu-btn span::after{left:0;top:6px}
+.nav.open .menu-btn span{background:transparent}
+.nav.open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}
+.nav.open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.7rem;font-size:.88rem;font-weight:500;letter-spacing:.01em;border:1px solid var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-solid{background:var(--ink);color:var(--paper)}
+.btn-solid:hover{background:#000}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.btn .arr{transition:transform .2s}
+.btn:hover .arr{transform:translateX(3px)}
+
+/* HERO */
+.hero{padding:calc(76px + clamp(3rem,7vw,6rem)) var(--px) clamp(3rem,6vw,5rem)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(2rem,5vw,5rem);align-items:end}
+.hero .label{margin-bottom:1.6rem;display:block}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.7rem,5.4vw,5rem);line-height:1.02;letter-spacing:-.015em}
+h1 em{font-style:italic}
+.hero-side p{color:var(--ink-2);font-size:1.05rem;line-height:1.75;margin-bottom:2rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+
+.hero-media{margin-top:clamp(3rem,6vw,4.5rem);aspect-ratio:12/5;overflow:hidden;background:var(--paper-2);border:1px solid var(--rule)}
+.hero-media img{width:100%;height:100%;object-fit:cover}
+.sheet-hero{margin-top:clamp(3rem,6vw,4.5rem);border:1px solid var(--ink);background:var(--white);position:relative}
+.sheet-hero svg{width:100%;height:auto}
+.sheet-hero svg path,.sheet-hero svg line,.sheet-hero svg rect{fill:none;stroke:var(--ink);stroke-width:1;vector-effect:non-scaling-stroke}
+.sheet-hero svg .grid line{stroke:rgba(22,24,27,.08)}
+.sheet-hero svg .wl{stroke-dasharray:8 5}
+.sheet-hero svg .thin{stroke:rgba(22,24,27,.35)}
+.sheet-hero svg text{font-family:var(--mono);font-size:10px;fill:var(--ink-3);letter-spacing:.08em}
+.sheet-hero .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.6s cubic-bezier(.55,.1,.2,1) .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.title-block{position:absolute;right:-1px;bottom:-1px;display:grid;grid-template-columns:auto auto;border:1px solid var(--ink);background:var(--white);font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase}
+.title-block div{padding:.45rem .8rem;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.title-block div:nth-child(2n){border-right:none}
+.title-block div:nth-last-child(-n+2){border-bottom:none}
+.title-block span{display:block;color:var(--ink-3);font-size:.52rem;margin-bottom:.1rem}
+
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid var(--rule);margin-top:clamp(2.5rem,5vw,4rem)}
+.fact{padding:.4rem 1.4rem 0;border-right:1px solid var(--rule)}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4vw,3.2rem);line-height:1}
+.fact span{display:block;font-size:.84rem;color:var(--ink-2);margin-top:.5rem}
+
+/* SECTIONS */
+.section{padding:var(--py) var(--px);border-top:1px solid var(--rule)}
+.sec-head{display:flex;align-items:baseline;gap:1rem;margin-bottom:clamp(2rem,4vw,3.2rem)}
+.sec-no{font-family:var(--mono);font-size:.72rem;color:var(--ink-3)}
+.sec-head .label{color:var(--ink)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4.2vw,3.5rem);line-height:1.08;letter-spacing:-.01em}
+h2 em{font-style:italic}
+h3{font-family:var(--serif);font-weight:500;font-size:1.3rem;line-height:1.25}
+.lede{color:var(--ink-2);font-size:1.06rem;line-height:1.8;max-width:56ch}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:end;margin-bottom:clamp(2.5rem,5vw,4rem)}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);margin-top:clamp(3rem,6vw,5rem)}
+.svc{padding:2rem 1.8rem 2.2rem 0;border-bottom:1px solid var(--rule)}
+.svc:not(:nth-child(4n+1)){padding-left:1.8rem;border-left:1px solid var(--rule)}
+.svc .label{display:block;margin-bottom:1.1rem}
+.svc h3{margin-bottom:.7rem}
+.svc p{color:var(--ink-2);font-size:.95rem;line-height:1.7}
+
+/* DESIGN SPIRAL */
+.spiral-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.spiral-fig svg{width:100%;height:auto;overflow:visible}
+.sp-spoke{stroke:var(--rule);stroke-width:1}
+.sp-path{fill:none;stroke:var(--ink);stroke-width:1.4}
+.sp-ring{fill:none;stroke:var(--hair);stroke-width:1;stroke-dasharray:3 4}
+.sp-dot{fill:var(--paper);stroke:var(--ink);stroke-width:1.2;transition:fill .2s}
+.sp-node{cursor:pointer}
+.sp-node circle{fill:var(--white);stroke:var(--ink);stroke-width:1;transition:fill .2s}
+.sp-node text{font-family:var(--mono);font-size:12px;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.sp-name{font-family:var(--sans);font-size:14px;fill:var(--ink-2);pointer-events:none}
+.sp-node.on circle{fill:var(--ink)}.sp-node.on text{fill:var(--paper)}
+.sp-dot.on{fill:var(--ink)}
+.sp-spoke.on{stroke:var(--ink)}
+.sp-name.on{fill:var(--ink);font-weight:500}
+.sp-round{font-family:var(--mono);font-size:10px;letter-spacing:.12em;fill:var(--ink-3);text-transform:uppercase;paint-order:stroke;stroke:var(--paper);stroke-width:5px;stroke-linejoin:round}
+.sp-center{font-family:var(--serif);font-size:22px;fill:var(--ink);text-anchor:middle}
+.sp-center-s{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;fill:var(--ink-3);text-anchor:middle}
+.spiral-panel h3{font-size:1.7rem;font-weight:400;margin:.6rem 0 .8rem}
+.spiral-panel>p{color:var(--ink-2);line-height:1.8}
+.sp-out{margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--rule)}
+.sp-out p{margin-top:.4rem;font-size:.95rem}
+.sp-list{list-style:none;margin-top:1.8rem;display:grid;grid-template-columns:1fr 1fr;gap:.35rem}
+.sp-list button{width:100%;text-align:left;background:none;border:1px solid var(--rule);padding:.5rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);display:flex;gap:.6rem}
+.sp-list button span{font-family:var(--mono);font-size:.7rem;color:var(--ink-3)}
+.sp-list button[aria-pressed="true"]{border-color:var(--ink);color:var(--ink)}
+
+/* WORK */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.6rem)}
+.proj{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--rule);transition:border-color .25s}
+.proj:hover{border-color:var(--ink)}
+.proj-sheet{aspect-ratio:2/1;border-bottom:1px solid var(--rule);background-color:var(--white);background-image:linear-gradient(var(--hair) 1px,transparent 1px),linear-gradient(90deg,var(--hair) 1px,transparent 1px);background-size:24px 24px;background-position:-1px -1px;position:relative;overflow:hidden}
+.proj-sheet img{width:100%;height:100%;object-fit:cover}
+.proj-sheet svg{width:100%;height:100%}
+.proj-sheet svg path,.proj-sheet svg line,.proj-sheet svg rect,.proj-sheet svg circle{fill:none;stroke:var(--ink);stroke-width:1.15;vector-effect:non-scaling-stroke}
+.proj-sheet svg .wl{stroke-dasharray:6 4}
+.proj-sheet svg .faint{stroke:rgba(22,24,27,.3)}
+.proj-no{position:absolute;left:.7rem;top:.55rem;font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;color:var(--ink-3)}
+.proj-body{padding:1.25rem 1.35rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.proj-body .label{font-size:.6rem}
+.proj-body p{color:var(--ink-2);font-size:.9rem;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.7rem}
+.chip{font-family:var(--mono);font-size:.6rem;letter-spacing:.04em;padding:.22rem .55rem;border:1px solid var(--rule);color:var(--ink-2)}
+
+.register{margin-top:clamp(4rem,8vw,6rem)}
+.reg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.reg-head h3{font-size:1.9rem;font-weight:400}
+.search input{width:min(360px,82vw);background:var(--white);border:1px solid var(--rule);padding:.8rem 1rem;font-size:.92rem;outline:none;border-radius:0;-webkit-appearance:none;transition:border-color .2s}
+.search input:focus{border-color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.filters{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.4rem}
+.filter{font-size:.8rem;padding:.42rem .9rem;border:1px solid var(--rule);background:transparent;cursor:pointer;color:var(--ink-2);transition:all .2s}
+.filter:hover{border-color:var(--ink);color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.filter .n{opacity:.55;margin-left:.35rem;font-family:var(--mono);font-size:.7rem}
+.reg-table{border-top:1px solid var(--ink)}
+.reg-group{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;padding:1.3rem 0 .6rem;border-bottom:1px solid var(--rule);color:var(--ink)}
+.reg-row{display:grid;grid-template-columns:2.4rem minmax(0,2.1fr) 4.4rem repeat(7,4.1rem) minmax(0,1.4fr);gap:.5rem;padding:.8rem 0;border-bottom:1px solid var(--rule);align-items:center}
+.reg-th{font-family:var(--mono);font-size:.58rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);padding:.7rem 0;border-bottom:1px solid var(--ink);position:sticky;top:64px;background:var(--paper);z-index:2}
+.reg-row .c{text-align:center;display:flex;justify-content:center}
+.reg-row .c i{width:9px;height:9px;border-radius:50%;border:1px solid var(--rule);display:block}
+.reg-row .c i.y,.reg-legend i.y{background:var(--ink);border-color:var(--ink)}
+.reg-n{font-family:var(--mono);font-size:.66rem;color:var(--ink-3)}
+.reg-name{font-size:.96rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:baseline}
+.reg-size{font-family:var(--mono);font-size:.74rem;color:var(--ink-2)}
+.reg-other{font-size:.84rem;color:var(--ink-2)}
+.reg-tags{display:none}
+.reg-legend{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--ink-3);margin-top:1rem}
+.reg-legend i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.photo-btn{background:none;border:none;padding:0;font:inherit;text-align:left;cursor:pointer;border-bottom:1px solid var(--ink-3)}
+.photo-btn::after{content:' ◱';font-size:.8em;color:var(--ink-3)}
+.photo-btn:hover{border-bottom-color:var(--ink)}
+.proj-sheet.has-photo{cursor:zoom-in}
+.lightbox{border:none;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh;margin:auto}
+.lightbox::backdrop{background:rgba(20,22,24,.86)}
+.lightbox img{max-width:100%;max-height:82vh;display:block;margin:0 auto}
+.lightbox figcaption{color:#E9E6E0;font-size:.9rem;padding:.8rem 0;text-align:center}
+.lb-close{position:fixed;top:1rem;right:1.2rem;width:44px;height:44px;border:1px solid rgba(233,230,224,.4);background:transparent;color:#E9E6E0;font-size:1.6rem;cursor:pointer}
+.wip{font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;padding:.12rem .4rem;border:1px solid var(--ink-3);color:var(--ink-2)}
+.reg-table.collapsed{max-height:600px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.reg-more{margin-top:1.2rem}
+.beyond{margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid var(--rule);display:grid;grid-template-columns:auto auto 1fr;gap:.6rem 2rem;align-items:baseline}
+.beyond p{font-size:.92rem;color:var(--ink-2)}
+.beyond p b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--ink)}
+.beyond ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
+.beyond li{font-size:.9rem;color:var(--ink-2)}
+.beyond li b{font-family:var(--mono);font-weight:500;font-size:.8rem;color:var(--ink);margin-right:.45rem}
+.reg-empty{padding:1.4rem 0;color:var(--ink-2)}
+
+/* STUDIO (dark band) */
+.studio{background:var(--night);color:var(--night-ink);padding:var(--py) var(--px)}
+.studio .sec-no{color:var(--night-mute)}
+.studio .label{color:var(--night-mute)}
+.studio .sec-head .label{color:var(--night-ink)}
+.studio-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,6rem);align-items:center}
+.studio p{color:var(--night-mute);line-height:1.8;margin:1.4rem 0 2rem;max-width:48ch}
+.studio-list{list-style:none;border-top:1px solid var(--night-rule);margin-bottom:2.2rem}
+.studio-list li{display:grid;grid-template-columns:2.4rem 1fr;padding:.95rem 0;border-bottom:1px solid var(--night-rule);font-size:.95rem}
+.studio-list li span{font-family:var(--mono);font-size:.7rem;color:var(--night-mute);padding-top:.2rem}
+.studio .btn{border-color:var(--night-ink);color:var(--night-ink)}
+.studio .btn-solid{background:var(--night-ink);color:var(--night)}
+.studio .btn-solid:hover{background:#fff}
+.studio-art{border:1px solid var(--night-rule);background:var(--night-2);aspect-ratio:4/3;position:relative;overflow:hidden}
+.studio-art svg{position:absolute;inset:0;width:100%;height:100%}
+.studio-art path,.studio-art line,.studio-art rect,.studio-art circle{fill:none;stroke:var(--night-ink);stroke-width:1;vector-effect:non-scaling-stroke}
+.studio-art .g line{stroke:rgba(233,230,224,.07)}
+.studio-art .dim{stroke:rgba(233,230,224,.35)}
+.studio-art .wl{stroke:rgba(233,230,224,.55);stroke-dasharray:6 5}
+.studio-art text{font-family:var(--mono);font-size:9px;fill:var(--night-mute);letter-spacing:.1em}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(2.5rem,6vw,6rem)}
+.about-body p{color:var(--ink-2);line-height:1.85;margin-bottom:1.2rem;font-size:1.02rem}
+.about-body > p:first-of-type{font-family:var(--serif);font-size:1.5rem;line-height:1.45;color:var(--ink)}
+.cv{border-top:1px solid var(--ink)}
+.cv-row{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
+.cv-row .label{padding-top:.25rem}
+.cv-row b{font-weight:500;display:block;font-size:.97rem}
+.cv-row span{color:var(--ink-2);font-size:.88rem}
+.tools{margin-top:2.2rem}
+.tools .label{display:block;margin-bottom:.8rem}
+.tools p{font-size:.95rem;color:var(--ink-2);line-height:1.9}
+
+/* KNOWLEDGE */
+.know-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.topics{border-top:1px solid var(--ink);list-style:none}
+.topics li{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding:.95rem 0;border-bottom:1px solid var(--rule);font-size:.95rem;color:var(--ink-2)}
+.topics li b{font-family:var(--mono);font-weight:400;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);padding-top:.2rem}
+.yt-card{background:var(--white);border:1px solid var(--rule);padding:clamp(1.6rem,3vw,2.4rem)}
+.yt-card .label{display:block;margin-bottom:1rem}
+.yt-card h3{font-size:1.6rem;font-weight:400;margin-bottom:.8rem}
+.yt-card p{color:var(--ink-2);font-size:.95rem;line-height:1.75;margin-bottom:1.6rem}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.contact-grid .lede{margin:1.4rem 0 2.4rem}
+.channels{border-top:1px solid var(--ink)}
+.channels .label{display:block;padding:1rem 0 .4rem}
+.channel{display:flex;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule);transition:padding .25s}
+.channel:hover{padding-left:.4rem}
+.channel svg{width:18px;height:18px;fill:var(--ink);flex-shrink:0}
+.channel span{flex:1;font-size:.97rem}
+.channel small{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.personal{margin-top:1.6rem;font-size:.88rem;color:var(--ink-2)}
+.personal a{color:var(--ink);border-bottom:1px solid var(--ink-3)}
+.personal a:hover{border-color:var(--ink)}
+.based{margin-top:1.4rem;font-size:.88rem;color:var(--ink-3)}
+form{background:var(--white);border:1px solid var(--rule);padding:clamp(1.5rem,3vw,2.4rem);display:grid;gap:1.1rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.fg{display:grid;gap:.4rem}
+.fg label{font-size:.8rem;font-weight:500;color:var(--ink)}
+.fg input,.fg select,.fg textarea{width:100%;background:transparent;border:none;border-bottom:1px solid var(--rule);padding:.55rem 0;font-size:.98rem;outline:none;border-radius:0;-webkit-appearance:none;appearance:none;transition:border-color .2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-bottom-color:var(--ink)}
+.fg select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 10px) 55%,calc(100% - 5px) 55%;background-size:5px 5px;background-repeat:no-repeat;cursor:pointer}
+.fg textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;left:-5000px}
+.form-foot{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:.4rem}
+.form-msg{font-size:.88rem;color:var(--ink-2);min-height:1.3em}
+.form-msg.ok{color:var(--ink)}
+
+/* FOOTER */
+footer{background:var(--night);color:var(--night-ink);padding:2.2rem var(--px)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.f-name{font-size:.86rem;color:var(--night-mute)}
+.socials{display:flex;gap:.5rem}
+.socials a{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--night-rule);color:var(--night-mute);transition:color .2s,border-color .2s}
+.socials a:hover{color:var(--night-ink);border-color:var(--night-ink)}
+.socials svg{width:16px;height:16px;fill:currentColor}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media (max-width:1000px){
+  .spiral-wrap{grid-template-columns:1fr}
+  .services{grid-template-columns:1fr 1fr}
+  .hero-grid,.split,.studio-grid,.about-grid,.know-grid,.contact-grid{grid-template-columns:1fr}
+  .work-grid{grid-template-columns:1fr 1fr}
+  .reg-th{display:none}
+  .beyond{grid-template-columns:1fr}
+  .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.4rem;-webkit-overflow-scrolling:touch}
+  .filter{white-space:nowrap;flex-shrink:0}
+  .reg-row{grid-template-columns:2.4rem minmax(0,1fr) auto}
+  .reg-row .c,.reg-other{display:none}
+  .reg-tags{display:flex;flex-wrap:wrap;gap:.3rem;grid-column:2/-1}
+  .reg-tags em{font-style:normal;font-family:var(--mono);font-size:.6rem;padding:.15rem .45rem;border:1px solid var(--rule);color:var(--ink-2)}
+  .svc,.svc:not(:nth-child(4n+1)){padding:1.8rem 1.4rem 2rem 0;border-left:none}
+  .svc:nth-child(2n){padding-left:1.4rem;border-left:1px solid var(--rule)}
+  .sp-name{display:none}
+  .facts{grid-template-columns:1fr 1fr;row-gap:1.6rem}
+  .menu-btn{display:block}
+  .nav-cta{display:none}
+  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--rule);max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav.open .nav-links{max-height:480px}
+  .nav-links a{display:block;padding:1rem var(--px);border-top:1px solid var(--rule);font-size:1rem}
+  .nav-links a::after{display:none}
+  .title-block{position:static;border-left:none;border-right:none;border-bottom:none;grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .services,.work-grid{grid-template-columns:1fr}
+  .svc:nth-child(2n){padding-left:0;border-left:none}
+  .row{grid-template-columns:1fr}
+  .cv-row,.topics li{grid-template-columns:1fr;gap:.2rem}
+  .brand-sub{display:none}
+  .brand-text{padding-left:.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .sheet-hero .draw{stroke-dashoffset:0}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to content</a>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Abdelrahman Mamdouh, back to top">
+      <img src="images/logo-black.png" alt="" width="317" height="169">
+      <span class="brand-text">
+        <span class="brand-name">Abdelrahman Mamdouh</span>
+        <span class="brand-sub">Naval Architect</span>
+      </span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#studio">Design Studio</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#knowledge">Knowledge</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Start a project</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="label">Naval Architect &amp; Marine Engineer</span>
+        <h1>Naval architecture, from lines plan <em>to launch.</em></h1>
+      </div>
+      <div class="hero-side">
+        <p>Design and engineering for aluminium, GRP, HDPE and steel vessels: leisure boats and
+           catamarans, interceptors and landing barges, workboats and superyacht concepts.</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-solid">View work <span class="arr">→</span></a>
+          <a href="studio/" class="btn btn-line">Open the Design Studio</a>
+        </div>
+      </div>
+    </div>
+
+    <figure class="hero-media" id="heroMedia">
+      <!-- Your hero picture: upload it as images/hero.jpg (wide, about 2400 × 1000 px). Until then this area stays hidden. -->
+      <img src="images/hero.jpg" alt="Vessel designed by Abdelrahman Mamdouh" onerror="this.closest('figure').remove()">
+    </figure>
+
+    <div class="facts">
+      <div class="fact"><b>10+</b><span>Years in practice</span></div>
+      <div class="fact"><b>75+</b><span>Vessels and craft designed</span></div>
+      <div class="fact"><b>12+</b><span>Vessel types</span></div>
+      <div class="fact"><b>5</b><span>Countries served</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- WORK -->
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="sec-head"><span class="sec-no">02</span><span class="label">Selected work</span></div>
+        <h2>Vessels, structures <em>and studies.</em></h2>
+      </div>
+      <p class="lede">A selection of recent and representative projects, followed by the complete project register.</p>
+    </div>
+
+    <div class="work-grid" id="featured"></div>
+
+    <div class="register" id="register">
+      <div class="reg-head">
+        <div>
+          <span class="label">Project register</span>
+          <h3><span id="regCount">0</span> projects</h3>
+        </div>
+        <label class="search"><span class="sr">Search projects</span>
+          <input type="search" id="regSearch" placeholder="Search: catamaran, FEA, HDPE…"></label>
+      </div>
+      <div class="filters" id="regFilters" role="group" aria-label="Filter by category"></div>
+      <div class="reg-table" id="regTable"><div class="reg-row reg-th" id="regHead" aria-hidden="true"></div><div id="regBody"></div></div>
+      <p class="reg-legend"><i class="y"></i> Scope of work delivered. Click a project name with a picture to view it.</p>
+      <button class="btn btn-line reg-more" id="regMore" hidden>Show all projects</button>
+      <div class="beyond">
+        <span class="label">Beyond naval architecture</span>
+        <p><b>14</b> further projects in related engineering fields:</p>
+        <ul>
+          <li><b>6</b>Product design</li>
+          <li><b>4</b>Mechanical &amp; leisure equipment</li>
+          <li><b>2</b>Architecture &amp; interiors</li>
+          <li><b>1</b>Automotive CFD</li>
+          <li><b>1</b>CNC manufacturing</li>
+        </ul>
+      </div>
+      <p class="reg-empty" id="regEmpty" hidden>No projects match that search. Try a vessel type or a word like “structure”.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="sec-head"><span class="sec-no">03</span><span class="label">Services</span></div>
+        <h2>The full design cycle, <em>or any part of it.</em></h2>
+      </div>
+      <p class="lede">Ship design is iterative. Every stage affects the others, so each turn of the design spiral
+        refines the whole vessel until it converges into a design ready for the yard.</p>
+    </div>
+
+    <div class="spiral-wrap">
+      <div class="spiral-fig">
+        <svg id="spiral" viewBox="0 0 640 640" role="img" aria-label="Design spiral with eight stages, repeated over three rounds: concept, preliminary and detailed design"></svg>
+      </div>
+      <div class="spiral-panel" aria-live="polite">
+        <span class="label" id="spNo">Stage 01</span>
+        <h3 id="spTitle"></h3>
+        <p id="spText"></p>
+        <div class="sp-out"><span class="label">You receive</span><p id="spOut"></p></div>
+        <ol class="sp-list" id="spList"></ol>
+      </div>
+    </div>
+
+    <div class="services">
+      <div class="svc"><span class="label">Lines · 3D hull surface</span><h3>Concept &amp; hull form</h3><p>Main dimensions and proportions, hull lines and a fair 3D surface, tested early so the concept is buildable before it gets expensive.</p></div>
+      <div class="svc"><span class="label">GA drawings</span><h3>General arrangement</h3><p>Deck layouts, profile and sections that fit the owner's brief, the crew and the equipment, from 6 m craft to 80 m yachts.</p></div>
+      <div class="svc"><span class="label">ISO 12215 · Drawings</span><h3>Structural design</h3><p>Scantlings and structural drawings in aluminium, GRP, HDPE or steel, sized for how and where the vessel will operate.</p></div>
+      <div class="svc"><span class="label">Hydrostatics</span><h3>Stability</h3><p>Hydrostatics and stability analysis to show the vessel floats upright and safe across its loading conditions.</p></div>
+      <div class="svc"><span class="label">Resistance · Flow</span><h3>CFD &amp; hydrodynamics</h3><p>Resistance and flow around the hull and appendages, compared across options to back the speed and power decision with data.</p></div>
+      <div class="svc"><span class="label">Stress analysis</span><h3>FEA</h3><p>Finite element analysis for structures and equipment where hand calculations fall short: cranes, frames, foundations and details.</p></div>
+      <div class="svc"><span class="label">Production models · Visuals</span><h3>3D models &amp; renders</h3><p>Detailed 3D models for production and photoreal renders for owners, investors and marketing, from the same model.</p></div>
+      <div class="svc"><span class="label">Existing vessels · Build</span><h3>Reverse engineering &amp; liaison</h3><p>Reconstructing hulls and structure from existing vessels, 3D scanning, and engineering support on the yard floor during construction.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STUDIO -->
+<section class="studio" id="studio">
+  <div class="wrap">
+    <div class="studio-grid">
+      <div>
+        <div class="sec-head"><span class="sec-no">04</span><span class="label">Design Studio</span></div>
+        <h2>Shape a vessel <em>in your browser.</em></h2>
+        <p>An interactive tool for early-stage thinking: set the main particulars, see the hull in 3D,
+           get a first feel for performance and structure, then send the design to me as an enquiry.</p>
+        <ul class="studio-list">
+          <li><span>01</span>Design: dimensions, layout and 3D hull</li>
+          <li><span>02</span>Performance: speed, power and range</li>
+          <li><span>03</span>Structure &amp; build: midship section and build location</li>
+          <li><span>04</span>Your design: the general arrangement sheet, sent to me in one click</li>
+        </ul>
+        <a href="studio/" class="btn btn-solid">Open the Design Studio <span class="arr">→</span></a>
+      </div>
+      <div class="studio-art" aria-hidden="true">
+        <svg viewBox="0 0 480 360">
+          <g class="g">
+            <line x1="0" y1="60" x2="480" y2="60"/><line x1="0" y1="120" x2="480" y2="120"/><line x1="0" y1="180" x2="480" y2="180"/><line x1="0" y1="240" x2="480" y2="240"/><line x1="0" y1="300" x2="480" y2="300"/>
+            <line x1="80" y1="0" x2="80" y2="360"/><line x1="160" y1="0" x2="160" y2="360"/><line x1="240" y1="0" x2="240" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/><line x1="400" y1="0" x2="400" y2="360"/>
+          </g>
+          <!-- body plan inset -->
+          <g transform="translate(392 70)">
+            <line class="dim" x1="0" y1="-34" x2="0" y2="34"/><line class="dim" x1="-44" y1="10" x2="44" y2="10"/>
+            <path d="M0 30 C20 28 34 16 38 -24"/><path d="M0 30 C-16 29 -30 20 -36 -24"/>
+            <path class="dim" d="M0 26 C14 24 26 14 30 -22"/><path class="dim" d="M0 22 C-10 21 -20 14 -26 -22"/>
+            <path class="dim" d="M0 18 C8 16 16 8 20 -20"/><path class="dim" d="M0 14 C-6 13 -12 8 -15 -20"/>
+          </g>
+          <text x="352" y="124">BODY PLAN</text>
+          <!-- hull -->
+          <path d="M58 192 C180 191 320 186 436 172 C428 200 414 218 394 228 C350 238 250 240 70 238 L60 234 Z"/>
+          <path d="M42 216 L60 216 L60 222 L42 222 Z"/>
+          <path class="dim" d="M70 224 C200 226 322 222 410 210"/>
+          <path d="M150 204 L238 202 L237 208 L150 210 Z"/><path d="M252 201 L300 199 L299 205 L252 207 Z"/>
+          <!-- superstructure -->
+          <path d="M104 191 L114 164 L246 159 C284 158 312 166 334 184"/>
+          <path d="M126 171 L246 166 C274 166 296 171 314 179 L126 182 Z"/>
+          <path d="M150 162 L160 145 L262 141 C276 141 288 146 300 157"/>
+          <path d="M146 133 L278 128"/><line x1="168" y1="145" x2="170" y2="133"/><line x1="258" y1="141" x2="256" y2="129"/>
+          <path d="M196 131 L203 115 L232 114 L236 129"/><line x1="216" y1="114" x2="216" y2="103"/><circle cx="216" cy="99" r="4"/>
+          <path class="dim" d="M334 179 L432 166"/>
+          <!-- waterline and reflections -->
+          <line class="wl" x1="24" y1="226" x2="456" y2="226"/>
+          <path class="dim" d="M90 248 L170 248 M210 251 L300 251 M130 257 L190 257 M250 259 L330 259"/>
+          <!-- dimensions -->
+          <line class="dim" x1="44" y1="286" x2="432" y2="286"/><line class="dim" x1="44" y1="280" x2="44" y2="292"/><line class="dim" x1="432" y1="280" x2="432" y2="292"/>
+          <text x="214" y="302">LOA</text>
+          <text x="442" y="220">DWL</text>
+          <text x="24" y="40">STUDIO · PROFILE</text>
+          <text x="340" y="340">SHEET 01</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">05</span><span class="label">About</span></div>
+    <div class="about-grid">
+      <div class="about-body">
+        <p>I'm Abdelrahman Mamdouh, a naval architect and marine engineer. I design vessels and the
+           structures around them, from first sketch to the yard floor.</p>
+        <p>I graduated in Naval Architecture &amp; Marine Engineering from Alexandria University in 2016
+           and have worked on international projects since, for shipyards, boat builders and owners in
+           Egypt, Australia, Germany, Indonesia and Iraq.</p>
+        <p>In 2020 I co-founded Chine Line, a naval architecture and project management firm, which I still
+           lead today. Alongside it I have worked remotely as naval architect and design manager for
+           Seaspec Marine Services and Alfa Boats in Brisbane and Yachtdesign MK in Stuttgart.</p>
+      </div>
+      <div class="cv">
+        <div class="cv-row"><span class="label">2022 — now</span><div><b>Independent Naval Architect</b><span>Worldwide</span></div></div>
+        <div class="cv-row"><span class="label">2020 — now</span><div><b>Co-founder &amp; Naval Architect</b><span>Chine Line</span></div></div>
+        <div class="cv-row"><span class="label">2023</span><div><b>Naval Architect</b><span>Yachtdesign MK, Stuttgart · remote</span></div></div>
+        <div class="cv-row"><span class="label">2021 — 2022</span><div><b>Design Manager</b><span>Alfa Boats, Brisbane · remote</span></div></div>
+        <div class="cv-row"><span class="label">2018 — 2022</span><div><b>Naval Architect</b><span>Seaspec Marine Services, Brisbane · remote</span></div></div>
+        <div class="cv-row"><span class="label">2016 — 2018</span><div><b>Independent Naval Architect &amp; Marine Engineer</b><span>Freelance</span></div></div>
+        <div class="cv-row"><span class="label">2011 — 2016</span><div><b>BSc Naval Architecture &amp; Marine Engineering</b><span>Alexandria University</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KNOWLEDGE -->
+<section class="section" id="knowledge">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">06</span><span class="label">Knowledge</span></div>
+    <div class="know-grid">
+      <div>
+        <h2>Naval architecture, <em>taught from real projects.</em></h2>
+        <p class="lede" style="margin:1.4rem 0 2.2rem">My YouTube channel shares footage and walkthroughs from past projects.
+          A full course on how vessels are actually designed is in preparation.</p>
+        <span class="label" style="display:block;margin-bottom:.8rem">Course in preparation</span>
+        <ul class="topics">
+          <li><b>Fundamentals</b>Hydrostatics, stability and structure for working engineers</li>
+          <li><b>Build series</b>One vessel from blank page to construction drawings</li>
+          <li><b>CFD &amp; FEA</b>Using simulation results to make design decisions</li>
+          <li><b>Rendering</b>From production model to client-ready visuals</li>
+          <li><b>ROVs</b>Designing small underwater vehicles</li>
+          <li><b>Boatyard</b>How yards work, and how designers can help them</li>
+        </ul>
+      </div>
+      <div class="yt-card">
+        <span class="label">YouTube</span>
+        <h3>Project footage &amp; walkthroughs.</h3>
+        <p>See parts of previous projects take shape, from 3D models to finished renders. Subscribe to be the
+           first to know when the course launches.</p>
+        <a class="btn btn-solid" href="https://www.youtube.com/@abdelrahmanmamdouh948" target="_blank" rel="noopener">Visit the channel <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-no">07</span><span class="label">Contact</span></div>
+    <div class="contact-grid">
+      <div>
+        <h2>Let's talk about <em>your vessel.</em></h2>
+        <p class="lede">Tell me about the vessel, the stage it's at and your timeline. I reply within 24 hours
+          with questions or a proposed scope.</p>
+
+        <div class="channels">
+          <span class="label">Follow Abdelrahman Mamdouh — Naval Architect</span>
+          <a class="channel" href="https://www.linkedin.com/company/abdelrahman-m-naval-architect/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            <span>LinkedIn</span><small>Follow →</small></a>
+          <a class="channel" href="https://www.facebook.com/AM.Naval.Architect" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+            <span>Facebook</span><small>Follow →</small></a>
+          <a class="channel" href="https://www.youtube.com/@abdelrahmanmamdouh948" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+            <span>YouTube</span><small>Subscribe →</small></a>
+        </div>
+        <p class="personal">Prefer to connect personally? <a href="https://www.linkedin.com/in/abmms/" target="_blank" rel="noopener">My LinkedIn profile</a></p>
+        <p class="based">Based in Alexandria, Egypt · Working worldwide</p>
+      </div>
+
+      <form id="contactForm" novalidate>
+        <div class="row">
+          <div class="fg"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="fg"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="row">
+          <div class="fg"><label for="f-company">Company <span style="color:var(--ink-3);font-weight:400">(optional)</span></label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+          <div class="fg">
+            <label for="f-service">Service</label>
+            <select id="f-service" name="service">
+              <option value="">Choose one</option>
+              <option>Full design package</option><option>Concept &amp; hull form</option>
+              <option>Structural design</option><option>Stability</option>
+              <option>CFD &amp; hydrodynamics</option><option>FEA</option>
+              <option>3D models &amp; renders</option><option>Construction liaison</option>
+              <option>Courses or content</option><option>Something else</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg"><label for="f-vessel">Vessel type and size</label><input id="f-vessel" name="vessel" type="text" placeholder="e.g. 12 m aluminium workboat"></div>
+        <div class="fg"><label for="f-msg">Project details</label><textarea id="f-msg" name="message" placeholder="Stage, timeline, class or flag requirements…" required></textarea></div>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form-foot">
+          <button type="submit" class="btn btn-solid" id="sendBtn">Send enquiry <span class="arr">→</span></button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog class="lightbox" id="lightbox" aria-label="Project picture"><figure><img src="" alt=""><figcaption></figcaption></figure><button class="lb-close" type="button" aria-label="Close">×</button></dialog>
+
+<footer>
+  <div class="wrap">
+    <p class="f-name">© <span id="year">2026</span> Abdelrahman Mamdouh - Naval Architect</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/company/abdelrahman-m-naval-architect/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a href="https://www.facebook.com/AM.Naval.Architect" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+      <a href="https://www.youtube.com/@abdelrahmanmamdouh948" target="_blank" rel="noopener" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ───────── CONTACT FORM ─────────
+   Enquiries are delivered by FormSubmit (formsubmit.co) to your inbox; the address
+   is never shown on the page. After activating, you can paste the random alias
+   FormSubmit emails you into FORM_ALIAS to keep the address out of the code too. */
+const MAIL = ['abdelrahman.mms', 'yahoo.com'];
+const FORM_ALIAS = '';
+
+/* ───────── PROJECTS ─────────
+   Each entry: [category, title, size, scope, other]
+   scope letters: m = 3D model, r = render, g = general arrangement, s = structure,
+                  t = stability, c = CFD, f = FEA
+   End a title with " *" to mark it as in progress.
+   PICTURES: upload a JPG to images/projects/ named after the project (see README),
+   and it appears automatically. */
+const CATS = {
+  yachts:     'Yachts & leisure craft',
+  commercial: 'Commercial & workboats',
+  patrol:     'Patrol, special & model craft',
+  subsea:     'Subsea & autonomous',
+  analysis:   'Analysis & case studies',
+  outfitting: 'Marine equipment & outfitting',
+  facilities: 'Facilities'
+};
+const SCOPE = [['m','3D'],['r','Render'],['g','GA'],['s','Structure'],['t','Stability'],['c','CFD'],['f','FEA']];
+const PROJECTS = [
+  ['yachts','Steel motor yacht, Rasheed','34 m','m','Reverse engineering, construction liaison, 3D scan (in progress)'],
+  ['yachts','Superyacht concept','60 m','mr',''],
+  ['yachts','Motor yacht','65 m','g',''],
+  ['yachts','Superyacht','80 m','g',''],
+  ['yachts','Cruising catamaran','46 ft','sc','Sail plan'],
+  ['yachts','Cruising catamaran','54 ft','sc','Sail plan'],
+  ['yachts','Cruising catamaran','80 ft','sc','Sail plan'],
+  ['yachts','Leisure boats, 16 designs','','msr',''],
+  ['yachts','Aluminium pleasure boat, twin inboard pod drives','10 m','ms','ISO 12215'],
+  ['yachts','Centre console','9 m','r',''],
+  ['yachts','Cabin design for a centre console boat','','mr',''],
+  ['yachts','Arabian sailing boat','12 m','m',''],
+  ['yachts','Hydrofoil catamaran','','mt','Hull surface model'],
+  ['yachts','Catamaran','17 ft','ms',''],
+  ['yachts','Electric boat','6.5 m','msr',''],
+  ['yachts','Electric HDPE boat','5 m','','Design'],
+  ['yachts','HDPE boat','20 ft','ms',''],
+  ['yachts','High-speed aluminium boat','2 m','s',''],
+  ['yachts','Kayak','','s',''],
+  ['yachts','Floating home','','m',''],
+  ['yachts','House Ama','8 m','','Design'],
+  ['yachts','Architectural concept boat','','','Concept'],
+
+  ['commercial','Oil tankers, 3 vessels','','m',''],
+  ['commercial','General cargo ship sections','','m',''],
+  ['commercial','Passenger supply vessel','30 m','g',''],
+  ['commercial','Pilot boat','14 m','g',''],
+  ['commercial','Landing barges, 6 designs','','msr',''],
+  ['commercial','Landing craft','8 m','msg',''],
+  ['commercial','Workboats, 4 designs','','mr',''],
+  ['commercial','Workboat','5 m','','Design'],
+  ['commercial','Small craft fleet, 11 boats','4–9.6 m','mr',''],
+  ['commercial','Pontoon','24 m','r',''],
+  ['commercial','Service boat','','s','Structural drawings'],
+  ['commercial','Barge bottom structure','','s',''],
+
+  ['patrol','Interceptors, 2 designs','','msr',''],
+  ['patrol','Interceptor','10 m','msr',''],
+  ['patrol','Electric RIB','6 m','msr',''],
+  ['patrol','Aluminium firefighting RIB','10 m','','Design'],
+  ['patrol','Riverine boat','8 m','mg','Concept'],
+  ['patrol','DDG-1000 Zumwalt RC model','','ms',''],
+  ['patrol','RC boat *','','m',''],
+
+  ['subsea','ROVs, 3 designs','','m',''],
+  ['subsea','Semi-submersible geological survey drone','','','Concept'],
+
+  ['analysis','Floating crane case study (Hyundai crane)','','f',''],
+  ['analysis','Sailing yacht bulb keel case study','','','Hydrodynamic study'],
+  ['analysis','Graduation project','','r',''],
+
+  ['outfitting','HDPE floating dock','','','Design'],
+  ['outfitting','Dredge head','','','Design'],
+  ['outfitting','Lifting framework','','','Design'],
+  ['outfitting','Machinery trailer','','','Design'],
+  ['outfitting','Door ramp','','','Design'],
+  ['outfitting','Fuel tank','','','Design'],
+  ['outfitting','Gondola','','','Design'],
+  ['outfitting','Ship grill','','','Design'],
+  ['outfitting','Yacht outfitting items','','','Design'],
+  ['outfitting','Dining table for a vessel','','','Design'],
+  ['outfitting','Watertight doors','','','Design'],
+  ['outfitting','Marine aluminium stairs','','','Design'],
+  ['outfitting','Shipping container approval','','m',''],
+
+  ['facilities','Boat building factory with procurement','1,000 m²','','Layout, procurement'],
+];
+
+/* Featured cards. Picture file name: images/projects/featured-1.jpg … featured-9.jpg (in this order). */
+const FEATURED = [
+  { draw:'yacht', kind:'Yacht · Reverse engineering & liaison', title:'34 m steel motor yacht, Rasheed', text:'Hull and structure reconstructed from the existing yacht, with engineering support during construction. A full 3D scan model is in progress.', chips:['LOA ≈ 34 m','Steel'] },
+  { draw:'yacht2', kind:'Yacht · Concept', title:'60 m superyacht concept', text:'Concept 3D model and photoreal renders for a 60 m motor yacht.', chips:['LOA 60 m','3D','Render'] },
+  { draw:'cat', kind:'Multihull · Engineering', title:'46, 54 & 80 ft catamarans', text:'Structural design, CFD and sail plans for a family of cruising catamarans.', chips:['Structure','CFD','Sail plan'] },
+  { draw:'crane', kind:'Analysis · FEA', title:'Floating crane case study', text:'Finite element study of a floating crane structure under lifting loads.', chips:['FEA','Case study'] },
+  { draw:'hydrofoil', kind:'Multihull · Hydrostatics', title:'Hydrofoil catamaran', text:'Hull surface model and stability analysis for a foiling catamaran.', chips:['Stability','Surface model'] },
+  { draw:'landing', kind:'Workboat · Full design', title:'Landing barges & landing craft', text:'3D models, structure and renders for a range of bow-ramp landing barges, plus an 8 m landing craft.', chips:['7 designs','Structure','Render'] },
+  { draw:'interceptor', kind:'Patrol · Full design', title:'Interceptors & electric RIB', text:'High-speed interceptors and a 6 m electric RIB: 3D models, structural design and renders.', chips:['Aluminium','Structure','Render'] },
+  { draw:'plan', kind:'Facility · Layout', title:'Boat building factory', text:'1,000 m² boat building facility: layout, production flow and procurement, plus a fleet of 11 small craft.', chips:['1,000 m²','Procurement'] },
+  { draw:'rov', kind:'Subsea · Design', title:'ROVs, 3 designs', text:'Remotely operated vehicles: frame, buoyancy and thruster layout in 3D.', chips:['Subsea','3D design'] }
+];
+
+/* Design spiral stages */
+const STAGES = [
+  ['Requirements','Owner requirements & mission','We start from how the vessel will be used: route, speed, payload, crew, budget and the standards it must meet.','A clear design brief and a list of the decisions that drive the design.'],
+  ['Proportions','Concept & main dimensions','Length, beam, draft and displacement are set against the mission, comparing options before committing to one.','Main particulars and a concept sketch or 3D massing.'],
+  ['Hull form','Hull form & lines','The hull shape is developed and faired for the speed range, seakeeping and buildability in the chosen material.','Lines plan and a fair 3D hull surface.'],
+  ['Arrangement','General arrangement','Spaces, decks, machinery, tanks and equipment are laid out around the people who will use the vessel.','General arrangement drawings: profile, decks and sections.'],
+  ['Stability','Hydrostatics & stability','Weight and buoyancy are balanced, and stability is checked across the vessel’s loading conditions.','Hydrostatic curves and a stability assessment.'],
+  ['Speed & power','Resistance & propulsion','Resistance is predicted and refined with CFD, then matched to engines, propellers or jets.','Speed–power curves and CFD flow results.'],
+  ['Structure','Structure & weights','Scantlings are sized for the operating loads, with FEA for complex details, and the weight estimate is updated.','Structural drawings, scantling calculations and FEA results.'],
+  ['Production','3D model, renders & build','The design is completed as a production 3D model, with renders for the owner and support on the yard floor.','Production 3D model, photoreal renders and construction support.']
+];
+
+const DRAW = {
+  yacht:'<line class="wl" x1="20" y1="128" x2="380" y2="128"/><path d="M40 98 L362 86 C356 110 342 128 318 138 L62 140 Q48 140 46 132 Z"/><path d="M92 97 L92 72 L250 72 L280 92"/><path d="M128 72 L128 54 L232 54 L246 70"/><path d="M104 84 L262 84"/><path class="faint" d="M60 120 L300 118 C330 114 346 104 356 96"/>',
+  yacht2:'<line class="wl" x1="20" y1="128" x2="380" y2="128"/><path d="M30 100 L370 86 C364 112 348 130 322 140 L52 142 Q36 142 34 132 Z"/><path d="M80 98 L80 74 L262 74 L296 94"/><path d="M118 74 L118 56 L246 56 L262 72"/><path d="M150 56 L156 42 L232 42 L240 54"/><path d="M92 86 L276 86"/>',
+  cat:'<line class="wl" x1="40" y1="138" x2="360" y2="138"/><path d="M70 92 L330 92 L330 106 L70 106 Z"/><path d="M70 106 L70 124 Q85 158 100 124 L100 106"/><path d="M300 106 L300 124 Q315 158 330 124 L330 106"/><path d="M100 92 L118 62 L282 62 L300 92"/><line x1="200" y1="62" x2="200" y2="14"/><path d="M126 76 L274 76"/>',
+  crane:'<line class="wl" x1="20" y1="140" x2="380" y2="140"/><path d="M50 126 L350 126 L346 152 L54 152 Z"/><path d="M110 126 L140 70 L170 126"/><path d="M140 70 L300 22"/><path class="faint" d="M140 78 L300 30"/><line x1="300" y1="22" x2="300" y2="96"/><rect x="290" y="96" width="20" height="14"/><path d="M60 126 L60 104 L100 104 L100 126"/>',
+  hydrofoil:'<line class="wl" x1="40" y1="96" x2="360" y2="96"/><path d="M80 70 L320 70 L320 82 L80 82 Z"/><path d="M80 82 L80 96 Q95 118 110 96 L110 82"/><path d="M290 82 L290 96 Q305 118 320 96 L320 82"/><line x1="95" y1="106" x2="95" y2="150"/><line x1="305" y1="106" x2="305" y2="150"/><path d="M70 150 L330 150"/><path d="M110 70 L126 48 L274 48 L290 70"/>',
+  landing:'<line class="wl" x1="30" y1="126" x2="370" y2="126"/><path d="M50 102 L300 102 L310 112 L304 136 L58 136 Q50 134 50 126 Z"/><path d="M300 102 L346 78 L352 86 L312 112"/><path d="M64 102 L64 66 L122 66 L128 102"/><path d="M72 80 L118 80"/><path class="faint" d="M140 94 L290 94"/>',
+  interceptor:'<line class="wl" x1="30" y1="126" x2="370" y2="126"/><path d="M50 112 L350 98 C344 114 328 126 304 132 L62 134 Q50 134 50 124 Z"/><path d="M150 108 L164 80 L226 80 L236 104"/><path d="M170 80 L178 66 L216 66 L222 80"/><path class="faint" d="M60 124 L320 120"/>',
+  plan:'<rect x="60" y="34" width="280" height="132"/><line class="faint" x1="130" y1="34" x2="130" y2="166"/><line class="faint" x1="200" y1="34" x2="200" y2="166"/><line class="faint" x1="270" y1="34" x2="270" y2="166"/><line class="faint" x1="60" y1="100" x2="340" y2="100"/><path d="M150 112 L250 112 L262 124 L250 136 L150 136 Z"/><path d="M150 52 L230 52 L240 60 L230 68 L150 68 Z"/><line class="wl" x1="340" y1="124" x2="384" y2="124"/>',
+  rov:'<line class="wl" x1="20" y1="40" x2="380" y2="40"/><rect x="120" y="70" width="160" height="34"/><rect x="128" y="104" width="144" height="48"/><line x1="128" y1="152" x2="112" y2="164"/><line x1="272" y1="152" x2="288" y2="164"/><circle cx="110" cy="128" r="12"/><circle cx="290" cy="128" r="12"/><circle cx="200" cy="128" r="10"/><path d="M200 70 C200 56 210 46 224 42"/>'
+};
+
+(function () {
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const pad = n => String(n).padStart(2, '0');
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const slug = t => t.replace(/ \*$/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const imgCache = {};
+  const probe = (src) => imgCache[src] || (imgCache[src] = new Promise(res => {
+    const im = new Image(); im.onload = () => res(true); im.onerror = () => res(false); im.src = src;
+  }));
+
+  /* Photo viewer */
+  const lb = document.getElementById('lightbox');
+  const openPhoto = (src, title) => {
+    lb.querySelector('img').src = src; lb.querySelector('img').alt = title;
+    lb.querySelector('figcaption').textContent = title;
+    if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+  };
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.closest('.lb-close')) lb.close ? lb.close() : lb.removeAttribute('open'); });
+
+  /* Featured: show images/projects/featured-N.jpg when uploaded, otherwise the line drawing */
+  const feat = document.getElementById('featured');
+  feat.innerHTML = FEATURED.map((f, i) => `
+    <article class="proj">
+      <div class="proj-sheet" data-src="images/projects/featured-${i + 1}.jpg" data-title="${esc(f.title)}">
+        <span class="proj-no">${pad(i + 1)}</span>
+        <svg viewBox="0 0 400 200" aria-hidden="true">${DRAW[f.draw] || ''}</svg>
+      </div>
+      <div class="proj-body">
+        <span class="label">${esc(f.kind)}</span>
+        <h3>${esc(f.title)}</h3>
+        <p>${esc(f.text)}</p>
+        <div class="chips">${f.chips.map(c => `<span class="chip">${esc(c)}</span>`).join('')}</div>
+      </div>
+    </article>`).join('');
+  feat.querySelectorAll('.proj-sheet').forEach(sh => probe(sh.dataset.src).then(ok => {
+    if (!ok) return;
+    sh.classList.add('has-photo');
+    sh.querySelector('svg').outerHTML = `<img src="${sh.dataset.src}" alt="${sh.dataset.title}" loading="lazy">`;
+    sh.addEventListener('click', () => openPhoto(sh.dataset.src, sh.dataset.title));
+  }));
+
+  /* Register as a scope matrix */
+  const body = document.getElementById('regBody');
+  const table = document.getElementById('regTable');
+  const more = document.getElementById('regMore');
+  const search = document.getElementById('regSearch');
+  const fw = document.getElementById('regFilters');
+  let active = 'all', expanded = false;
+  const counts = PROJECTS.reduce((m, p) => (m[p[0]] = (m[p[0]] || 0) + 1, m), {});
+  fw.innerHTML = `<button class="filter" data-filter="all" aria-pressed="true">All<span class="n">${PROJECTS.length}</span></button>` +
+    Object.keys(CATS).map(k => `<button class="filter" data-filter="${k}" aria-pressed="false">${esc(CATS[k])}<span class="n">${counts[k] || 0}</span></button>`).join('');
+  document.getElementById('regHead').innerHTML =
+    `<span></span><span>Project</span><span>Size</span>` + SCOPE.map(([, n]) => `<span class="c">${n}</span>`).join('') + `<span>Also</span>`;
+
+  const render = () => {
+    const q = search.value.trim().toLowerCase();
+    let html = '', shown = 0;
+    Object.keys(CATS).forEach(cat => {
+      if (active !== 'all' && active !== cat) return;
+      const rows = PROJECTS.filter(p => {
+        if (p[0] !== cat) return false;
+        if (!q) return true;
+        const words = SCOPE.filter(([k]) => p[3].includes(k)).map(([, n]) => n).join(' ');
+        return (p[1] + ' ' + p[2] + ' ' + p[4] + ' ' + words + ' ' + CATS[cat]).toLowerCase().includes(q);
+      });
+      if (!rows.length) return;
+      html += `<div class="reg-group">${esc(CATS[cat])}</div>`;
+      html += rows.map(([, title, size, scope, other]) => {
+        shown++;
+        const wip = title.endsWith(' *'), name = wip ? title.slice(0, -2) : title;
+        const tags = SCOPE.filter(([k]) => scope.includes(k)).map(([, n]) => n);
+        return `<div class="reg-row" data-src="images/projects/${slug(title + (size ? ' ' + size : ''))}.jpg" data-title="${esc(name)}">
+          <span class="reg-n">${pad(shown)}</span>
+          <span class="reg-name"><span class="nm">${esc(name)}</span>${wip ? '<span class="wip">In progress</span>' : ''}</span>
+          <span class="reg-size">${esc(size)}</span>
+          ${SCOPE.map(([k, n]) => `<span class="c" title="${n}"><i class="${scope.includes(k) ? 'y' : ''}" aria-label="${scope.includes(k) ? n : ''}"></i></span>`).join('')}
+          <span class="reg-other">${esc(other)}</span>
+          <span class="reg-tags">${[...tags, other].filter(Boolean).map(t => `<em>${esc(t)}</em>`).join('')}</span>
+        </div>`;
+      }).join('');
+    });
+    body.innerHTML = html;
+    document.getElementById('regCount').textContent = shown;
+    document.getElementById('regEmpty').hidden = shown > 0;
+    const collapse = !expanded && !q && active === 'all' && shown > 14;
+    table.classList.toggle('collapsed', collapse);
+    more.hidden = !collapse;
+    more.textContent = 'Show all ' + shown + ' projects';
+    body.querySelectorAll('.reg-row').forEach(r => probe(r.dataset.src).then(ok => {
+      if (!ok) return;
+      const nm = r.querySelector('.nm');
+      const b = document.createElement('button');
+      b.className = 'photo-btn'; b.type = 'button'; b.textContent = nm.textContent;
+      b.setAttribute('aria-label', 'View picture: ' + nm.textContent);
+      b.addEventListener('click', () => openPhoto(r.dataset.src, r.dataset.title));
+      nm.replaceWith(b);
+    }));
+  };
+  fw.addEventListener('click', e => {
+    const b = e.target.closest('.filter'); if (!b) return;
+    active = b.dataset.filter;
+    fw.querySelectorAll('.filter').forEach(x => x.setAttribute('aria-pressed', x === b));
+    render();
+  });
+  search.addEventListener('input', render);
+  more.addEventListener('click', () => { expanded = true; render(); });
+  render();
+
+  /* Design spiral */
+  (function spiral() {
+    const svg = document.getElementById('spiral'); if (!svg) return;
+    const C = 320, R0 = 250, R1 = 64, TURNS = 3, N = STAGES.length;
+    const ang = k => -Math.PI / 2 + k * 2 * Math.PI / N;
+    const rAt = phi => R0 - (R0 - R1) * phi / (TURNS * 2 * Math.PI);
+    const pt = (r, a) => [C + r * Math.cos(a), C + r * Math.sin(a)];
+    let g = '';
+    [R0 + 6, (R0 + R1) / 2, R1 - 6].forEach(r => g += `<circle class="sp-ring" cx="${C}" cy="${C}" r="${r}"/>`);
+    for (let k = 0; k < N; k++) { const [x, y] = pt(R0 + 22, ang(k)), [x0, y0] = pt(R1 - 14, ang(k)); g += `<line class="sp-spoke" data-k="${k}" x1="${x0}" y1="${y0}" x2="${x}" y2="${y}"/>`; }
+    let d = '';
+    for (let i = 0; i <= 720; i++) { const phi = i / 720 * TURNS * 2 * Math.PI, [x, y] = pt(rAt(phi), -Math.PI / 2 + phi); d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1); }
+    g += `<path class="sp-path" d="${d}"/>`;
+    for (let t = 0; t < TURNS; t++) for (let k = 0; k < N; k++) {
+      const phi = t * 2 * Math.PI + k * 2 * Math.PI / N, [x, y] = pt(rAt(phi), ang(k));
+      g += `<circle class="sp-dot" data-k="${k}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5"/>`;
+    }
+    STAGES.forEach((s, k) => {
+      const a = ang(k), [x, y] = pt(R0 + 40, a), [lx, ly] = pt(R0 + 64, a);
+      const cos = Math.cos(a), anchor = Math.abs(cos) < .2 ? 'middle' : (cos > 0 ? 'start' : 'end');
+      const dy = Math.abs(cos) < .2 ? (Math.sin(a) < 0 ? -26 : 30) : 5;
+      const tx = Math.abs(cos) < .2 ? x : lx;
+      g += `<g class="sp-node" data-k="${k}" tabindex="0" role="button" aria-label="Stage ${k + 1}: ${esc(s[1])}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="15"/><text x="${x.toFixed(1)}" y="${y.toFixed(1)}">${k + 1}</text></g>`;
+      g += `<text class="sp-name" data-k="${k}" x="${tx.toFixed(1)}" y="${(Math.abs(cos) < .2 ? y + dy : ly + dy * 0).toFixed(1)}" text-anchor="${anchor}" dominant-baseline="central">${esc(s[0])}</text>`;
+    });
+    g += `<text class="sp-round" x="${C + 10}" y="${C - R0 + 14}">Round 1 · Concept</text>`;
+    g += `<text class="sp-round" x="${C + 10}" y="${C - rAt(2 * Math.PI) + 14}">Round 2 · Preliminary</text>`;
+    g += `<text class="sp-round" x="${C + 10}" y="${C - rAt(4 * Math.PI) + 14}">Round 3 · Detail</text>`;
+    g += `<text class="sp-center" x="${C}" y="${C + 4}">Design</text><text class="sp-center-s" x="${C}" y="${C + 22}">CONVERGES</text>`;
+    svg.innerHTML = g;
+    const list = document.getElementById('spList');
+    list.innerHTML = STAGES.map((s, k) => `<li><button type="button" data-k="${k}" aria-pressed="false"><span>${pad(k + 1)}</span>${esc(s[0])}</button></li>`).join('');
+    const set = k => {
+      svg.querySelectorAll('[data-k]').forEach(el => el.classList.toggle('on', +el.dataset.k === k));
+      list.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.k === k));
+      document.getElementById('spNo').textContent = 'Stage ' + pad(k + 1) + ' of ' + pad(N);
+      document.getElementById('spTitle').textContent = STAGES[k][1];
+      document.getElementById('spText').textContent = STAGES[k][2];
+      document.getElementById('spOut').textContent = STAGES[k][3];
+    };
+    svg.querySelectorAll('.sp-node').forEach(n => {
+      n.addEventListener('click', () => set(+n.dataset.k));
+      n.addEventListener('mouseenter', () => set(+n.dataset.k));
+      n.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); set(+n.dataset.k); } });
+    });
+    list.addEventListener('click', e => { const b = e.target.closest('button'); if (b) set(+b.dataset.k); });
+    set(0);
+  })();
+
+  /* Contact form */
+  const form = document.getElementById('contactForm');
+  const msg = document.getElementById('formMsg');
+  const sendBtn = document.getElementById('sendBtn');
+  const addr = () => MAIL.join('@');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(form));
+    if (d._honey) return;
+    if (!d.name.trim() || !d.email.trim() || !d.message.trim()) {
+      msg.className = 'form-msg'; msg.textContent = 'Please add your name, email and a few project details.'; return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) {
+      msg.className = 'form-msg'; msg.textContent = 'Please check your email address.'; return;
+    }
+    sendBtn.disabled = true; msg.className = 'form-msg'; msg.textContent = 'Sending…';
+    const payload = {
+      name: d.name, email: d.email, company: d.company || '-', service: d.service || '-',
+      vessel: d.vessel || '-', message: d.message,
+      _subject: 'Website enquiry — ' + (d.service || 'General') + ' (' + d.name + ')',
+      _replyto: d.email, _template: 'table', _captcha: 'false'
+    };
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/' + (FORM_ALIAS || addr()), {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'send failed');
+      form.reset();
+      msg.className = 'form-msg ok';
+      msg.textContent = 'Thank you, your enquiry has been sent. I will reply within 24 hours.';
+    } catch (err) {
+      /* Fallback: open the visitor's email app with the message ready */
+      const body = 'Name: ' + d.name + '\nEmail: ' + d.email + '\nCompany: ' + (d.company || '-') +
+        '\nService: ' + (d.service || '-') + '\nVessel: ' + (d.vessel || '-') + '\n\n' + d.message;
+      location.href = 'mailto:' + addr() + '?subject=' + encodeURIComponent(payload._subject) + '&body=' + encodeURIComponent(body);
+      msg.className = 'form-msg';
+      msg.textContent = 'Opening your email app to send the message.';
+    } finally { sendBtn.disabled = false; }
+  });
+
+  /* Nav: menu, scrolled state, active link */
+  const nav = document.getElementById('nav');
+  const btn = document.getElementById('menuBtn');
+  const closeMenu = () => { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-label', 'Open menu'); };
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', closeMenu));
+  const onScroll = () => nav.classList.toggle('scrolled', scrollY > 10);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  if (!('IntersectionObserver' in window)) return;
+  const links = document.querySelectorAll('#navLinks a');
+  const sio = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => sio.observe(s));
+
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .08 });
+  document.querySelectorAll('.split,.proj,.services,.studio-grid,.about-grid,.know-grid,.contact-grid,.facts')
+    .forEach((el, i) => {
+      el.classList.add('reveal');
+      if (el.matches('.proj')) el.style.transitionDelay = (i % 3) * 70 + 'ms';
+      io.observe(el);
+    });
+})();
+</script>
+</body>
+</html>
