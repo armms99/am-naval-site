@@ -2,8 +2,10 @@
 
 Website of Abdelrahman Mamdouh - Naval Architect. Plain HTML, no build step, hosted on GitHub Pages.
 
+© 2026 Abdelrahman Mamdouh. All rights reserved. See `LICENSE`. No part of this repository may be copied or reused without written permission.
+
 - `index.html` — main site
-- `studio/index.html` — Design Studio (am-naval.com/studio/)
+- `studio/index.html` — Design Studio (am-naval.com/studio/). This file is protected (compressed and scrambled); keep the readable `studio-source.html` on your computer for future edits.
 - `signature.html` — email signature page
 - `images/` — logo, icons and your pictures
 
@@ -135,7 +137,7 @@ End a name with ` *` to mark it in progress. If you rename a project, its pictur
 
 ## Contact form (activate once, after the site is live)
 
-Enquiries go to abdelrahman.mms@yahoo.com through FormSubmit (formsubmit.co). The address is never shown on the page.
+Enquiries go to your email inbox through FormSubmit (formsubmit.co). The address is never shown on the page.
 
 1. On the live site, send one enquiry to yourself.
 2. Click the activation link FormSubmit emails you (check spam).
