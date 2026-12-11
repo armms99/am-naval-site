@@ -135,13 +135,16 @@ In `index.html`, find `const PROJECTS`. Each line is one project:
 Scope letters: m = 3D model, r = render, g = general arrangement, s = structure, t = stability, c = CFD, f = FEA.
 End a name with ` *` to mark it in progress. If you rename a project, its picture name changes too.
 
-## Contact form (activate once, after the site is live)
+## Contact form and Design Studio sending
 
-Enquiries go to your email inbox through FormSubmit (formsubmit.co). The address is never shown on the page.
+Both forms send through your own Google Apps Script sender. Its code (`Code.gs`) is in your private source zip,
+not in this repository. Your email address is set inside that script only.
 
-1. On the live site, send one enquiry to yourself.
-2. Click the activation link FormSubmit emails you (check spam).
-3. Optional: paste the random alias from that email into `FORM_ALIAS` in `index.html`.
+The website only needs the sender's web address, pasted once into `form-config.js`:
+
+`window.AM_FORM_ENDPOINT = 'https://script.google.com/macros/s/…/exec';`
+
+The Design Studio attaches the general arrangement sheet to the email as a PNG.
 
 ## Email signature
 

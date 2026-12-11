@@ -693,13 +693,9 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   </div>
 </footer>
 
+<script src="form-config.js"></script>
 <script>
-/* ───────── CONTACT FORM ─────────
-   Enquiries are delivered by FormSubmit (formsubmit.co) to your inbox; the address
-   is never shown on the page. After activating, you can paste the random alias
-   FormSubmit emails you into FORM_ALIAS to keep the address out of the code too. */
-const MAIL = ['abdelrahman.mms', 'yahoo.com'];
-const FORM_ALIAS = '';
+/* Contact form endpoint is set in form-config.js (shared with the Design Studio). */
 
 /* ───────── PROJECTS ─────────
    Each entry: [category, title, size, scope, other]
@@ -982,11 +978,11 @@ const DRAW = {
     set(0);
   })();
 
-  /* Contact form */
+  /* Contact form → your own sender (form-config.js) */
   const form = document.getElementById('contactForm');
   const msg = document.getElementById('formMsg');
   const sendBtn = document.getElementById('sendBtn');
-  const addr = () => MAIL.join('@');
+  const btnLabel = sendBtn.innerHTML;
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(form));
@@ -997,31 +993,26 @@ const DRAW = {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) {
       msg.className = 'form-msg'; msg.textContent = 'Please check your email address.'; return;
     }
-    sendBtn.disabled = true; msg.className = 'form-msg'; msg.textContent = 'Sending…';
-    const payload = {
-      name: d.name, email: d.email, company: d.company || '-', service: d.service || '-',
-      vessel: d.vessel || '-', message: d.message,
-      _subject: 'Website enquiry — ' + (d.service || 'General') + ' (' + d.name + ')',
-      _replyto: d.email, _template: 'table', _captcha: 'false'
+    const url = window.AM_FORM_ENDPOINT;
+    if (!url) { msg.className = 'form-msg'; msg.textContent = 'The form is being set up. Please reach me on LinkedIn for now.'; return; }
+    sendBtn.disabled = true; sendBtn.textContent = 'Sending…'; msg.className = 'form-msg'; msg.textContent = '';
+    const body = {
+      source: 'website', subject: 'Website enquiry: ' + (d.service || 'General') + ' (' + d.name + ')', replyTo: d.email.trim(),
+      fields: [['Name', d.name], ['Email', d.email], ['Company', d.company || '-'], ['Service', d.service || '-'],
+               ['Vessel', d.vessel || '-'], ['Project details', d.message]]
     };
+    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 20000);
     try {
-      const r = await fetch('https://formsubmit.co/ajax/' + (FORM_ALIAS || addr()), {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(payload)
-      });
+      const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body), signal: ctl.signal });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'send failed');
+      if (!r.ok || !j.ok) throw new Error(j.error || 'send failed');
       form.reset();
       msg.className = 'form-msg ok';
       msg.textContent = 'Thank you, your enquiry has been sent. I will reply within 24 hours.';
     } catch (err) {
-      /* Fallback: open the visitor's email app with the message ready */
-      const body = 'Name: ' + d.name + '\nEmail: ' + d.email + '\nCompany: ' + (d.company || '-') +
-        '\nService: ' + (d.service || '-') + '\nVessel: ' + (d.vessel || '-') + '\n\n' + d.message;
-      location.href = 'mailto:' + addr() + '?subject=' + encodeURIComponent(payload._subject) + '&body=' + encodeURIComponent(body);
       msg.className = 'form-msg';
-      msg.textContent = 'Opening your email app to send the message.';
-    } finally { sendBtn.disabled = false; }
+      msg.innerHTML = 'Sorry, the message could not be sent. Please try again, or <a href="https://www.linkedin.com/company/abdelrahman-m-naval-architect/" target="_blank" rel="noopener" style="border-bottom:1px solid">message me on LinkedIn</a>.';
+    } finally { clearTimeout(t); sendBtn.disabled = false; sendBtn.innerHTML = btnLabel; }
   });
 
   /* Nav: menu, scrolled state, active link */
